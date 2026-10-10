@@ -3245,11 +3245,17 @@
                 },
                 "ThermosphericDensity_POD": {
                     "uom": "kg/m3",
-                    "name": "Thermospheric neutral density"
+                    "name": "Thermospheric neutral density",
+                    "maskValues": [
+                        {"source": 9.99e+32, "target": "NaN"}
+                    ]
                 },
                 "ThermosphericDensityOrbitMean_POD": {
                     "uom": "kg/m3",
-                    "name": "Orbit-mean thermospheric neutral density"
+                    "name": "Orbit-mean thermospheric neutral density",
+                    "maskValues": [
+                        {"source": 9.99e+32, "target": "NaN"}
+                    ]
                 },
                 "ValidityFlag": {
                     "uom": null,
