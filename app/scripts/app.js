@@ -1207,7 +1207,7 @@ var RELATED_VARIABLES = {
           id: "DNS_ACC"
         }, {at: 0});
         filtered_collection.add({
-          name: "Star Tracker Energetic Particle Flux - (STR EPF)",
+          name: "Star Tracker Energetic Particle Flux (STR EPF)",
           visible: containerSelection['STR_EPF'],
           color: "#a0d431",
           protocol: null,
@@ -1215,7 +1215,7 @@ var RELATED_VARIABLES = {
           id: "STR_EPF"
         }, {at: 0});
         filtered_collection.add({
-          name: "Midnight Plasmapause Index - (PPI FAC)",
+          name: "Midnight Plasmapause Index (PPI FAC)",
           visible: containerSelection['PPI_FAC'],
           color: "#241620",
           protocol: null,
@@ -1223,7 +1223,7 @@ var RELATED_VARIABLES = {
           id: "PPI_FAC"
         }, {at: 0});
         filtered_collection.add({
-          name: "Midlatitude Ionospheric Trough - (MIT TEC)",
+          name: "Midlatitude Ionospheric Trough (MIT TEC)",
           visible: containerSelection['MIT_TEC'],
           color: "#645600",
           protocol: null,
@@ -1231,7 +1231,7 @@ var RELATED_VARIABLES = {
           id: "MIT_TEC"
         }, {at: 0});
         filtered_collection.add({
-          name: "Midlatitude Ionospheric Trough - (MIT LP)",
+          name: "Midlatitude Ionospheric Trough (MIT LP)",
           visible: containerSelection['MIT_LP'],
           color: "#560064",
           protocol: null,
