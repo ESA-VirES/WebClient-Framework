@@ -3195,14 +3195,14 @@
         "SW_DNSxPOD_2_": {
             "satellite": "Swarm",
             "parameters": {
-                "NeutralDensity_POD": {
+                "ThermosphericDensity_POD": {
                     "selected": true,
                     "range": [0, 1.2e-12],
                     "colorscale": "jet",
                     "uom": "kg/m3",
                     "name": "Thermospheric neutral density"
                 },
-                "NeutralDensityOrbitMean_POD": {
+                "ThermosphericDensityOrbitMean_POD": {
                     "range": [0, 1.2e-12],
                     "colorscale": "jet",
                     "uom": "kg/m3",
@@ -3243,11 +3243,11 @@
                     "uom": "h",
                     "name": "Local solar time"
                 },
-                "NeutralDensity_POD": {
+                "ThermosphericDensity_POD": {
                     "uom": "kg/m3",
                     "name": "Thermospheric neutral density"
                 },
-                "NeutralDensityOrbitMean_POD": {
+                "ThermosphericDensityOrbitMean_POD": {
                     "uom": "kg/m3",
                     "name": "Orbit-mean thermospheric neutral density"
                 },
@@ -3264,7 +3264,7 @@
         "SW_DNSxACC_2_": {
             "satellite": "Swarm",
             "parameters": {
-                "NeutralDensity_ACC": {
+                "ThermosphericDensity_ACC": {
                     "selected": true,
                     "range": [0, 1.2e-12],
                     "colorscale": "jet",
@@ -3294,7 +3294,7 @@
                     "uom": "hour",
                     "name": "Local solar time"
                 },
-                "NeutralDensity_ACC": {
+                "ThermosphericDensity_ACC": {
                     "uom": "kg/m3",
                     "name": "Thermospheric neutral density",
                     "maskValues": [

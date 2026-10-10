@@ -46,7 +46,7 @@ var SCALAR_PARAM = [
   // STR EPF,
   "EPF", "EPD",
   // DNSxACC, DNSxPOD
-  "NeutralDensity_ACC", "NeutralDensity_POD", "NeutralDensityOrbitMean_POD", "ValidityFlag",
+  "ThermosphericDensity_ACC", "ThermosphericDensity_POD", "ThermosphericDensityOrbitMean_POD", "ValidityFlag",
 ];
 
 // parameters displayed by Cesium as vectors by Cesium (note that some of them
@@ -1191,7 +1191,7 @@ var RELATED_VARIABLES = {
 
         // Add generic product (which is container for A,B and C sats)
         filtered_collection.add({
-          name: "Neutral Density (DNS POD)",
+          name: "Thermospheric Neutral Density (DNS POD)",
           visible: containerSelection['DNS_POD'],
           color: "#de3ece",
           protocol: null,
@@ -1199,7 +1199,7 @@ var RELATED_VARIABLES = {
           id: "DNS_POD"
         }, {at: 0});
         filtered_collection.add({
-          name: "Neutral Density (DNS ACC)",
+          name: "Thermospheric Neutral Density (DNS ACC)",
           visible: containerSelection['DNS_ACC'],
           color: "#8e3ede",
           protocol: null,
