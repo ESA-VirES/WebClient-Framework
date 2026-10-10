@@ -243,6 +243,7 @@
                   case "retrieve_data":
                     requestedDatasets.push({
                       doNotLoadAsPrimary: process.doNotLoadAsPrimary || false,
+                      mergedTimeline: process.mergedTimeline || false,
                       layer: process.layer_id,
                       url: model.get("views")[0].urls[0]
                     });
