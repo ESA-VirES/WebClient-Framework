@@ -102,6 +102,10 @@
             "<p>Proton flux of energetic particles (>100 MeV) measured by each CHU (Camera Head Unit)</p>",
             "<a href='https://swarmhandbook.earth.esa.int/catalogue/SW_STRxEPF_1B' target='_blank'>Product specification</a><br>"
         ],
+        "EFI_FP": [
+            "<p>Faceplate plasma density at 16 Hz</p>",
+            "<a href='https://swarmhandbook.earth.esa.int/catalogue/SW_EFIx_LP_FP' target='_blank'>Product specification</a><br>"
+        ],
         "DNS_POD": [
             "<p>Thermospheric neutral density from precise orbit determination data</p>",
             "<a href='https://swarmhandbook.earth.esa.int/catalogue/SW_DNSxPOD_2_' target='_blank'>Product specification</a><br>",
@@ -3259,14 +3263,14 @@
         "SW_DNSxPOD_2_": {
             "satellite": "Swarm",
             "parameters": {
-                "NeutralDensity_POD": {
+                "ThermosphericDensity_POD": {
                     "selected": true,
                     "range": [0, 1.2e-12],
                     "colorscale": "jet",
                     "uom": "kg/m3",
                     "name": "Thermospheric neutral density"
                 },
-                "NeutralDensityOrbitMean_POD": {
+                "ThermosphericDensityOrbitMean_POD": {
                     "range": [0, 1.2e-12],
                     "colorscale": "jet",
                     "uom": "kg/m3",
@@ -3307,13 +3311,19 @@
                     "uom": "h",
                     "name": "Local solar time"
                 },
-                "NeutralDensity_POD": {
+                "ThermosphericDensity_POD": {
                     "uom": "kg/m3",
-                    "name": "Thermospheric neutral density"
+                    "name": "Thermospheric neutral density",
+                    "maskValues": [
+                        {"source": 9.99e+32, "target": "NaN"}
+                    ]
                 },
-                "NeutralDensityOrbitMean_POD": {
+                "ThermosphericDensityOrbitMean_POD": {
                     "uom": "kg/m3",
-                    "name": "Orbit-mean thermospheric neutral density"
+                    "name": "Orbit-mean thermospheric neutral density",
+                    "maskValues": [
+                        {"source": 9.99e+32, "target": "NaN"}
+                    ]
                 },
                 "ValidityFlag": {
                     "uom": null,
@@ -3328,7 +3338,7 @@
         "SW_DNSxACC_2_": {
             "satellite": "Swarm",
             "parameters": {
-                "NeutralDensity_ACC": {
+                "ThermosphericDensity_ACC": {
                     "selected": true,
                     "range": [0, 1.2e-12],
                     "colorscale": "jet",
@@ -3358,7 +3368,7 @@
                     "uom": "hour",
                     "name": "Local solar time"
                 },
-                "NeutralDensity_ACC": {
+                "ThermosphericDensity_ACC": {
                     "uom": "kg/m3",
                     "name": "Thermospheric neutral density",
                     "maskValues": [
@@ -4964,6 +4974,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_MITA_LP_2F"
@@ -4992,6 +5003,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_MITB_LP_2F"
@@ -5020,6 +5032,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_MITC_LP_2F"
@@ -5046,6 +5059,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "USER_DATA"
@@ -5076,6 +5090,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_MITATEC_2F"
@@ -5104,6 +5119,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_MITBTEC_2F"
@@ -5132,6 +5148,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_MITCTEC_2F"
@@ -5158,6 +5175,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "USER_DATA"
@@ -5188,6 +5206,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_PPIAFAC_2F"
@@ -5216,6 +5235,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_PPIBFAC_2F"
@@ -5244,6 +5264,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_PPICFAC_2F"
@@ -5270,6 +5291,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "doNotLoadAsPrimary": false,
                     "id": "retrieve_data",
                     "layer_id": "USER_DATA"
@@ -5408,6 +5430,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_DNSAACC_2_"
                 }
@@ -5435,6 +5458,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_DNSBACC_2_"
                 }
@@ -5462,6 +5486,7 @@
             },
             "processes" : [
                 {
+                    "mergedTimeline": true,
                     "id": "retrieve_data",
                     "layer_id": "SW_OPER_DNSCACC_2_"
                 }

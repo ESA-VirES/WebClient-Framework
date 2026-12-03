@@ -296,7 +296,7 @@ define(['backbone.marionette',
       } else {
         this.selectedFilterList = [
             'F', 'B_N', 'B_E', 'B_C', 'Dst', 'QDLat', 'MLT', 'LST',
-            'NeutralDensity_ACC', 'NeutralDensity_POD', 'ValidityFlag',
+            'ThermosphericDensity_ACC', 'ThermosphericDensity_POD', 'ValidityFlag',
         ];
       }
 
@@ -1325,9 +1325,9 @@ define(['backbone.marionette',
           "TEC", // MIT TEC
           "PPI", // PPI FAC
           "EPD", "EPF", // STR EPF
-          "NeutralDensity_ACC", // DNSxACC
-          "NeutralDensity_POD", // DNSxPOD
           "N_FP", "I_FP", // EFI LP FP
+          "ThermosphericDensity_ACC", // DNSxACC
+          "ThermosphericDensity_POD", // DNSxPOD
         ];
 
         // Go trough all plots and see if they need to be removed

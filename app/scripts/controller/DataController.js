@@ -243,6 +243,7 @@
                   case "retrieve_data":
                     requestedDatasets.push({
                       doNotLoadAsPrimary: process.doNotLoadAsPrimary || false,
+                      mergedTimeline: process.mergedTimeline || false,
                       layer: process.layer_id,
                       url: model.get("views")[0].urls[0]
                     });
@@ -461,10 +462,10 @@
           // STR EPF,
           "EPF", "EPD", "T_CHU", "RA", "DEC", "EPD_T_corr", "EPD_Dens_corr",
           "Flags_EPF", "SensorId",
-          // DNSxACC and DNSxPOD
-          "NeutralDensity_ACC", "NeutralDensity_POD", "NeutralDensityOrbitMean_POD", "ValidityFlag",
           // EFI LP FP
           "N_FP", "I_FP",
+          // DNSxACC and DNSxPOD
+          "ThermosphericDensity_ACC", "ThermosphericDensity_POD", "ThermosphericDensityOrbitMean_POD", "ValidityFlag",
         ];
 
         var retrieveUserUploads = (

@@ -45,10 +45,10 @@ var SCALAR_PARAM = [
   "PPI",
   // STR EPF,
   "EPF", "EPD",
-  // DNSxACC, DNSxPOD
-  "NeutralDensity_ACC", "NeutralDensity_POD", "NeutralDensityOrbitMean_POD", "ValidityFlag",
   // EFI LP FP
   "N_FP", "I_FP",
+  // DNSxACC, DNSxPOD
+  "ThermosphericDensity_ACC", "ThermosphericDensity_POD", "ThermosphericDensityOrbitMean_POD", "ValidityFlag",
 ];
 
 // parameters displayed by Cesium as vectors by Cesium (note that some of them
@@ -103,12 +103,6 @@ var MASTER_PRIORITY = [
   'SW_OPER_EEFATMS_2F', 'SW_OPER_EEFBTMS_2F', 'SW_OPER_EEFCTMS_2F', 'SW_OPER_EEFUTMS_2F',
   'SW_EXTD_EFIA_LP_FP', 'SW_EXTD_EFIB_LP_FP', 'SW_EXTD_EFIC_LP_FP', 'SW_EXTD_EFIU_LP_FP',
 ];
-
-var MERGED_MASTER_TIMELINE = [
-  'SW_OPER_MITA_LP_2F', 'SW_OPER_MITB_LP_2F', 'SW_OPER_MITC_LP_2F', 'SW_OPER_MITU_LP_2F',
-  'SW_OPER_MITATEC_2F', 'SW_OPER_MITBTEC_2F', 'SW_OPER_MITCTEC_2F', 'SW_OPER_MITUTEC_2F',
-  'SW_OPER_PPIAFAC_2F', 'SW_OPER_PPIBFAC_2F', 'SW_OPER_PPICFAC_2F', 'SW_OPER_PPIUFAC_2F',
-]
 
 // variable translations
 var REPLACED_SCALAR_VARIABLES = {
@@ -1201,7 +1195,7 @@ var RELATED_VARIABLES = {
 
         // Add generic product (which is container for A,B and C sats)
         filtered_collection.add({
-          name: "Neutral Density (DNS POD)",
+          name: "Thermospheric Neutral Density (DNS POD)",
           visible: containerSelection['DNS_POD'],
           color: "#de3ece",
           protocol: null,
@@ -1209,7 +1203,7 @@ var RELATED_VARIABLES = {
           id: "DNS_POD"
         }, {at: 0});
         filtered_collection.add({
-          name: "Neutral Density (DNS ACC)",
+          name: "Thermospheric Neutral Density (DNS ACC)",
           visible: containerSelection['DNS_ACC'],
           color: "#8e3ede",
           protocol: null,
@@ -1217,7 +1211,7 @@ var RELATED_VARIABLES = {
           id: "DNS_ACC"
         }, {at: 0});
         filtered_collection.add({
-          name: "Star Tracker Energetic Particle Flux - (STR EPF)",
+          name: "Star Tracker Energetic Particle Flux (STR EPF)",
           visible: containerSelection['STR_EPF'],
           color: "#a0d431",
           protocol: null,
@@ -1225,7 +1219,7 @@ var RELATED_VARIABLES = {
           id: "STR_EPF"
         }, {at: 0});
         filtered_collection.add({
-          name: "Midnight Plasmapause Index - (PPI FAC)",
+          name: "Midnight Plasmapause Index (PPI FAC)",
           visible: containerSelection['PPI_FAC'],
           color: "#241620",
           protocol: null,
@@ -1233,7 +1227,7 @@ var RELATED_VARIABLES = {
           id: "PPI_FAC"
         }, {at: 0});
         filtered_collection.add({
-          name: "Midlatitude Ionospheric Trough - (MIT TEC)",
+          name: "Midlatitude Ionospheric Trough (MIT TEC)",
           visible: containerSelection['MIT_TEC'],
           color: "#645600",
           protocol: null,
@@ -1241,7 +1235,7 @@ var RELATED_VARIABLES = {
           id: "MIT_TEC"
         }, {at: 0});
         filtered_collection.add({
-          name: "Midlatitude Ionospheric Trough - (MIT LP)",
+          name: "Midlatitude Ionospheric Trough (MIT LP)",
           visible: containerSelection['MIT_LP'],
           color: "#560064",
           protocol: null,
